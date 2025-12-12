@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Jassen | Portfolio</title>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <a href="#home" class="logo">Jassen</a>
+    <nav>
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- HOME SECTION -->
+    <section class="home" id="home">
+      <div class="home-img">
+        <img src="prof.jpg" alt="Photo of Ed Jassen" />
+      </div>
+
+      <div class="home-content">
+        <h1>Hi, It's <span>Ed Jassen</span></h1>
+        <h3 class="typing-text">I'm a <span></span></h3>
+
+        <p>
+          I'm a passionate and creative web developer who transforms ideas into clean,
+          modern, and functional websites. I focus on creating digital experiences
+          that are visually appealing, fast, and user-friendly.
+        </p>
+
+        <div class="social-icons">
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+
+        <a href="#contact" class="btn">Hire Me</a>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="about-grid">
+        <div class="about-text">
+          <h1><span>About</span> Me</h1>
+          <p>
+            Hi! I’m Ed Jassen, an IT student passionate about technology and software development. 
+            I’m learning to code and exploring different programming languages and web development tools. 
+            I love solving problems, building projects, and turning ideas into interactive experiences. 
+            I’m eager to grow my skills and contribute to meaningful tech projects.
+          </p>
+
+          <p>
+            I constantly learn new tools, refine my design sense, and bring concepts
+            to life with precision and creativity. 
+          </p>
+
+          <p>Let’s build something amazing together!</p>
+
+          <a href="#contact" class="secondary-button">Get in Touch</a>
+        </div>
+
+        <div class="about-image">
+          <img src="prof.jpg" alt="Profile Photo" />
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+<section id="projects">
+  <h1>Group <span>Projects</span></h1>
+
+  <div class="projects-container">
+
+    <!-- Row 1 -->
+    <div class="project-card">
+      <h2>Project 1: Figma Portfolio</h2>
+      <p>A prototype for making the portfolio website.</p>
+      <a href="subpage1.html" class="project-btn" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h2>Project 2: Portfolio Website</h2>
+      <p>A personal portfolio to show my projects.</p>
+      <a href="" class="project-btn" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h2>Project 3: Group Presentation</h2>
+      <p>A website created as a group task for infographic about digital accessibility.</p>
+      <a href="subpage3.html" class="project-btn" target="_blank">View Project</a>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="project-card">
+      <h2>Project 4: Research Paper</h2>
+      <p>A written research paper created collaboratively as a group.</p>
+      <a href="subpage4.html" class="project-btn" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h2>Project 5: Figma Group Presentation</h2>
+      <p>A group-designed Figma project presenting UI/UX concepts.</p>
+      <a href="subpage5.html" class="project-btn" target="_blank">View Project</a>
+    </div>
+    <div class="project-card">
+      <h2>Project 6: The Shrinking Giant</h2>
+      <p>A group presentation discussing The Shrinking Giant topic.</p>
+      <a href="subpage6.html" class="project-btn" target="_blank">View Project</a>
+    </div>
+
+  </div>
+</section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+      <div class="container">
+        <h1>Contact <span>Me</span></h1>
+
+        <form action="submission.html">
+          <div class="fullname">
+            <div class="form-group">
+              <label for="firstName">First Name</label>
+              <input type="text" id="firstName" placeholder="Enter your first name" required />
+            </div>
+
+            <div class="form-group">
+              <label for="lastName">Last Name</label>
+              <input type="text" id="lastName" placeholder="Enter your last name" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email address" required />
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Enter email subject" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Enter message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="primary-button">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <p>© 2025 - Web Development. All rights reserved.</p>
+  </footer>
+
+</body>
+
+</html>
